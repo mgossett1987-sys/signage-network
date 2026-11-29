@@ -1,14 +1,7 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-11-28T14:16:33-06:00",
+  "updated": "2026-11-29T01:39:51-06:00",
   "events": [
-    {
-      "title": "8th Annual Gardens Aglow",
-      "date": "2026-11-28",
-      "time": "5:00 PM",
-      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
-      "source": "Springfield-Greene County Park Board"
-    },
     {
       "title": "8th Annual Gardens Aglow",
       "date": "2026-11-29",
@@ -28,6 +21,13 @@
       "date": "2026-12-01",
       "time": "9:30 AM",
       "location": "Library Center - Story Hour Room (45)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Racing to Read Storytime",
+      "date": "2026-12-01",
+      "time": "10:00 AM",
+      "location": "Republic Branch Library",
       "source": "Springfield-Greene County Library"
     }
   ]
