@@ -1,33 +1,33 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-01T20:57:54-06:00",
+  "updated": "2026-12-03T01:45:27-06:00",
   "events": [
     {
-      "title": "Wacky Wednesday Playday",
-      "date": "2026-12-02",
+      "title": "Racing to Read Storytime",
+      "date": "2026-12-03",
+      "time": "10:00 AM",
+      "location": "Midtown Carnegie Branch Library",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Racing to Read Storytime",
+      "date": "2026-12-03",
+      "time": "10:00 AM",
+      "location": "Strafford Branch Library - Community Room (40)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Tiny Tots Storytime",
+      "date": "2026-12-04",
       "time": "9:30 AM",
       "location": "Library Center - Story Hour Room (45)",
       "source": "Springfield-Greene County Library"
     },
     {
-      "title": "Racing to Read Storytime",
-      "date": "2026-12-02",
-      "time": "10:00 AM",
-      "location": "Republic Branch Library",
-      "source": "Springfield-Greene County Library"
-    },
-    {
       "title": "Tiny Tots Storytime",
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "time": "10:00 AM",
-      "location": "Schweitzer Brentwood Branch Library - Community Room (100)",
-      "source": "Springfield-Greene County Library"
-    },
-    {
-      "title": "Racing to Read Storytime",
-      "date": "2026-12-02",
-      "time": "10:30 AM",
-      "location": "Ash Grove Branch Library - Community Room (25)",
+      "location": "Library Station - Story Hour Room (30)",
       "source": "Springfield-Greene County Library"
     }
   ]
