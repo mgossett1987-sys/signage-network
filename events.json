@@ -1,32 +1,32 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-05T01:59:34-06:00",
+  "updated": "2026-12-05T14:40:03-06:00",
   "events": [
     {
-      "title": "Reading Pals",
+      "title": "8th Annual Gardens Aglow",
       "date": "2026-12-05",
-      "time": "10:00 AM",
-      "location": "Strafford Branch Library - Community Room (40)",
-      "source": "Springfield-Greene County Library"
-    },
-    {
-      "title": "Racing to Read Storytime",
-      "date": "2026-12-05",
-      "time": "11:00 AM",
-      "location": "Library Station - Story Hour Room (30)",
-      "source": "Springfield-Greene County Library"
-    },
-    {
-      "title": "Intro. to Outdoor Rock Climbing at Lost Hill Park",
-      "date": "2026-12-05",
-      "time": "1:00 PM",
-      "location": "Lost Hill Park - 4705 N Farm Road 151 Springfield MO 65803",
+      "time": "5:00 PM",
+      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
       "source": "Springfield-Greene County Park Board"
     },
     {
-      "title": "DIY Ugly Sweater",
-      "date": "2026-12-05",
+      "title": "Bob Holden Community Jazz Ensemble: Holiday Concert",
+      "date": "2026-12-06",
       "time": "2:00 PM",
+      "location": "Library Center - Hatch Auditorium (500)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "8th Annual Gardens Aglow",
+      "date": "2026-12-06",
+      "time": "5:00 PM",
+      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
+      "source": "Springfield-Greene County Park Board"
+    },
+    {
+      "title": "Pajama Storytime",
+      "date": "2026-12-07",
+      "time": "6:00 PM",
       "location": "Library Center - Story Hour Room (45)",
       "source": "Springfield-Greene County Library"
     }
