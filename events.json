@@ -1,14 +1,7 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-05T14:40:03-06:00",
+  "updated": "2026-12-06T01:46:11-06:00",
   "events": [
-    {
-      "title": "8th Annual Gardens Aglow",
-      "date": "2026-12-05",
-      "time": "5:00 PM",
-      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
-      "source": "Springfield-Greene County Park Board"
-    },
     {
       "title": "Bob Holden Community Jazz Ensemble: Holiday Concert",
       "date": "2026-12-06",
@@ -28,6 +21,13 @@
       "date": "2026-12-07",
       "time": "6:00 PM",
       "location": "Library Center - Story Hour Room (45)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Ozarks Trombone Quartet: A Holiday Concert",
+      "date": "2026-12-07",
+      "time": "7:00 PM",
+      "location": "Library Center - Hatch Auditorium (500)",
       "source": "Springfield-Greene County Library"
     }
   ]
