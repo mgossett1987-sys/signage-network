@@ -1,33 +1,33 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-08T12:43:52-06:00",
+  "updated": "2026-12-09T05:39:08-06:00",
   "events": [
-    {
-      "title": "Monthly LEGO Brick Club",
-      "date": "2026-12-08",
-      "time": "3:30 PM",
-      "location": "Midtown Carnegie Branch Library - Community Room - Upper Level (60)",
-      "source": "Springfield-Greene County Library"
-    },
-    {
-      "title": "Science Time with STEAM Kits",
-      "date": "2026-12-08",
-      "time": "4:00 PM",
-      "location": "Willard Branch Library - Community Room (40)",
-      "source": "Springfield-Greene County Library"
-    },
-    {
-      "title": "Pajama Storytime",
-      "date": "2026-12-08",
-      "time": "6:30 PM",
-      "location": "Library Station - Story Hour Room (30)",
-      "source": "Springfield-Greene County Library"
-    },
     {
       "title": "Baby Book Club",
       "date": "2026-12-09",
       "time": "9:30 AM",
       "location": "Library Center - Story Hour Room (45)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Racing to Read Storytime",
+      "date": "2026-12-09",
+      "time": "10:00 AM",
+      "location": "Republic Branch Library",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Tiny Tots Storytime",
+      "date": "2026-12-09",
+      "time": "10:00 AM",
+      "location": "Schweitzer Brentwood Branch Library - Community Room (100)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Racing to Read Storytime",
+      "date": "2026-12-09",
+      "time": "10:30 AM",
+      "location": "Ash Grove Branch Library - Community Room (25)",
       "source": "Springfield-Greene County Library"
     }
   ]
