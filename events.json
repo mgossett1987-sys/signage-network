@@ -1,33 +1,33 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-09T05:39:08-06:00",
+  "updated": "2026-12-09T21:18:27-06:00",
   "events": [
     {
-      "title": "Baby Book Club",
-      "date": "2026-12-09",
-      "time": "9:30 AM",
-      "location": "Library Center - Story Hour Room (45)",
+      "title": "Racing to Read Storytime",
+      "date": "2026-12-10",
+      "time": "10:00 AM",
+      "location": "Midtown Carnegie Branch Library",
       "source": "Springfield-Greene County Library"
     },
     {
       "title": "Racing to Read Storytime",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "10:00 AM",
-      "location": "Republic Branch Library",
+      "location": "Strafford Branch Library - Community Room (40)",
       "source": "Springfield-Greene County Library"
     },
     {
-      "title": "Tiny Tots Storytime",
-      "date": "2026-12-09",
+      "title": "Sleepy Bears Storytime",
+      "date": "2026-12-10",
       "time": "10:00 AM",
-      "location": "Schweitzer Brentwood Branch Library - Community Room (100)",
+      "location": "Midtown Carnegie Branch Library",
       "source": "Springfield-Greene County Library"
     },
     {
-      "title": "Racing to Read Storytime",
-      "date": "2026-12-09",
-      "time": "10:30 AM",
-      "location": "Ash Grove Branch Library - Community Room (25)",
+      "title": "STEAM Explorers: Homeschool Thursday",
+      "date": "2026-12-10",
+      "time": "2:00 PM",
+      "location": "Library Station - Frisco Community Room (50)",
       "source": "Springfield-Greene County Library"
     }
   ]
