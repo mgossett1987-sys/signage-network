@@ -5,25 +5,15 @@
     "duration": 10000
   },
   {
-    "type": "image",
-    "url": "ads/unnamed.webp",
-    "duration": 10000
-  },
-  {
     "type": "weather",
     "location": "Springfield, MO",
-    "latitude": 37.2090,
+    "latitude": 37.209,
     "longitude": -93.2923,
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/awesomecut.webp",
-    "duration": 10000
-  },
-  {
-    "type": "image",
-    "url": "ads/1000012054.JPEG",
+    "url": "ads-new/2026-11-30_19-47-33_910.jpeg",
     "duration": 10000
   },
   {
@@ -33,7 +23,7 @@
   },
   {
     "type": "image",
-    "url": "ads/1000012056.JPEG",
+    "url": "ads-new/2026-12-01_11-27-22_761.jpg",
     "duration": 10000
   },
   {
@@ -42,44 +32,44 @@
   },
   {
     "type": "image",
-    "url": "ads/1000035237.JPEG",
+    "url": "ads-new/2026-12-04_11-14-03_344.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/1000038712.JPEG",
+    "url": "ads-new/2026-12-08_13-18-44_155.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/book-now.png",
+    "url": "ads/booking.png",
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/136d447874b3b06a54dafb2023c875d0.JPEG",
+    "url": "ads-new/2026-12-09_11-36-04_685.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/1895852841417948902.JPEG",
+    "url": "ads-new/2026-12-10_15-59-37_259.jpg",
     "duration": 10000
   },
   {
     "type": "weather",
     "location": "Springfield, MO",
-    "latitude": 37.2090,
+    "latitude": 37.209,
     "longitude": -93.2923,
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/20260818_170310.JPEG",
+    "url": "ads-new/2026-12-12_14-57-47_994.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/9e71ef7732216d6a751074da450af63a.JPEG",
+    "url": "ads-new/2026-12-12_15-16-41_352.jpeg",
     "duration": 10000
   },
   {
@@ -89,7 +79,7 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_0750.JPEG",
+    "url": "ads-new/2026-12-12_15-54-42_929.jpg",
     "duration": 10000
   },
   {
@@ -99,7 +89,7 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_1666.JPEG",
+    "url": "ads-new/2026-12-12_16-36-14_210.png",
     "duration": 10000
   },
   {
@@ -108,12 +98,12 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_1667.JPEG",
+    "url": "ads-new/2026-12-12_17-44-09_628.jpg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_1668.JPEG",
+    "url": "ads-new/2026-12-12_20-47-50_422.jpeg",
     "duration": 10000
   },
   {
@@ -123,39 +113,39 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_1671.JPEG",
+    "url": "ads-new/2026-12-13_19-22-30_948.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_1672.JPEG",
+    "url": "ads-new/2026-12-13_19-22-30_970.jpeg",
     "duration": 10000
   },
   {
     "type": "weather",
     "location": "Springfield, MO",
-    "latitude": 37.2090,
+    "latitude": 37.209,
     "longitude": -93.2923,
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/IMG_1734.JPEG",
+    "url": "ads-new/2026-12-13_19-22-34_392.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/booking-qr.png",
+    "url": "ads/booking-qr.png.png",
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/IMG_1764.JPEG",
+    "url": "ads-new/2026-12-13_19-22-36_127.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_1986.JPEG",
+    "url": "ads-new/2026-12-13_19-22-37_791.jpeg",
     "duration": 10000
   },
   {
@@ -165,7 +155,7 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_2102.JPEG",
+    "url": "ads-new/2026-12-13_19-22-39_564.jpeg",
     "duration": 10000
   },
   {
@@ -174,12 +164,12 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_2167.JPEG",
+    "url": "ads-new/2026-12-13_19-22-49_209.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_2209.JPEG",
+    "url": "ads-new/2026-12-13_19-22-56_993.jpeg",
     "duration": 10000
   },
   {
@@ -189,24 +179,24 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_2224.JPEG",
+    "url": "ads-new/2026-12-13_19-22-59_803.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_2330.JPEG",
+    "url": "ads-new/2026-12-13_19-23-14_992.jpeg",
     "duration": 10000
   },
   {
     "type": "weather",
     "location": "Springfield, MO",
-    "latitude": 37.2090,
+    "latitude": 37.209,
     "longitude": -93.2923,
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/IMG_2334.JPEG",
+    "url": "ads-new/2026-12-13_19-24-00_561.jpeg",
     "duration": 10000
   },
   {
@@ -216,22 +206,22 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_2345.JPEG",
+    "url": "ads-new/2026-12-13_19-24-03_285.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_2361.JPEG",
+    "url": "ads-new/2026-12-13_19-24-10_440.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/book-now.png",
+    "url": "ads/booking.png",
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/IMG_2363.JPEG",
+    "url": "ads-new/2026-12-13_19-24-13_862.jpeg",
     "duration": 10000
   },
   {
@@ -240,12 +230,12 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_2365.JPEG",
+    "url": "ads-new/2026-12-13_19-24-19_514.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_2412.JPEG",
+    "url": "ads-new/2026-12-13_19-24-20_776.jpeg",
     "duration": 10000
   },
   {
@@ -255,12 +245,12 @@
   },
   {
     "type": "image",
-    "url": "ads/IMG_3472.JPEG",
+    "url": "ads-new/2026-12-13_19-24-24_185.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/IMG_6471.JPEG",
+    "url": "ads-new/2026-12-13_19-24-25_475.jpeg",
     "duration": 10000
   },
   {
@@ -270,24 +260,24 @@
   },
   {
     "type": "image",
-    "url": "ads/a0fa55cd8e47325fe2df3ddfde25f419.JPEG",
+    "url": "ads-new/2026-12-13_19-24-29_841.jpeg",
     "duration": 10000
   },
   {
     "type": "weather",
     "location": "Springfield, MO",
-    "latitude": 37.2090,
+    "latitude": 37.209,
     "longitude": -93.2923,
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/att.NIxs52sQtqh1wrJMXD7KAORGHbRFVHhcajdJWVEpV_8.JPEG",
+    "url": "ads-new/2026-12-13_19-24-32_078.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/att.NxhBO7E1OLId0mUJl7bJYZqb6ERl9-C0lZyAbc3BHdU.JPEG",
+    "url": "ads-new/2026-12-13_19-24-34_446.jpeg",
     "duration": 10000
   },
   {
@@ -297,7 +287,7 @@
   },
   {
     "type": "image",
-    "url": "ads/att.VEtzEnV1QZwXyJMVx0iOPO4faUJTFjNvMBhHTzoNx-4.JPEG",
+    "url": "ads-new/2026-12-13_19-24-38_704.jpeg",
     "duration": 10000
   },
   {
@@ -306,7 +296,7 @@
   },
   {
     "type": "image",
-    "url": "ads/att.oNzlZzd82Y2Qp_z00iUECV7SvbS_GsfKIec7TW6SAhs.JPEG",
+    "url": "ads-new/2026-12-13_19-24-42_739.jpeg",
     "duration": 10000
   },
   {
@@ -316,34 +306,34 @@
   },
   {
     "type": "image",
-    "url": "ads/att.xeH68wEQlkN6OXrD8XhkYGw7WPOHteVLusn4Rnx4KRk.JPEG",
+    "url": "ads-new/2026-12-13_19-24-46_162.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/e20b6a8f09c75be8704f1f14c027e511.JPEG",
+    "url": "ads-new/2026-12-13_19-27-11_115.jpeg",
     "duration": 10000
   },
   {
     "type": "image",
-    "url": "ads/booking-qr.png",
+    "url": "ads/booking-qr.png.png",
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/f832f2ff103c804973c09fa1a1a29052.JPEG",
+    "url": "ads-new/2026-12-13_19-27-11_328.jpeg",
     "duration": 10000
   },
   {
     "type": "weather",
     "location": "Springfield, MO",
-    "latitude": 37.2090,
+    "latitude": 37.209,
     "longitude": -93.2923,
     "duration": 12000
   },
   {
     "type": "image",
-    "url": "ads/f9fc341a4090fb40c0d9d21203fad090.JPEG",
+    "url": "ads-new/2026-12-13_19-27-11_364.jpeg",
     "duration": 10000
   },
   {
@@ -361,3 +351,4 @@
     "duration": 12000
   }
 ]
+
