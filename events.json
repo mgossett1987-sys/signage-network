@@ -1,14 +1,7 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-16T15:12:35-06:00",
+  "updated": "2026-12-17T00:04:43-06:00",
   "events": [
-    {
-      "title": "Preschool Playtime",
-      "date": "2026-12-16",
-      "time": "6:00 PM",
-      "location": "Library Center - Story Hour Room (45)",
-      "source": "Springfield-Greene County Library"
-    },
     {
       "title": "Racing to Read Storytime",
       "date": "2026-12-17",
@@ -29,6 +22,13 @@
       "time": "5:00 PM",
       "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
       "source": "Springfield-Greene County Park Board"
+    },
+    {
+      "title": "Tiny Tots Storytime",
+      "date": "2026-12-18",
+      "time": "9:30 AM",
+      "location": "Library Center - Story Hour Room (45)",
+      "source": "Springfield-Greene County Library"
     }
   ]
 }
