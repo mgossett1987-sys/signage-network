@@ -1,32 +1,32 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-17T23:35:18-06:00",
+  "updated": "2026-12-18T16:08:58-06:00",
   "events": [
     {
-      "title": "Tiny Tots Storytime",
+      "title": "8th Annual Gardens Aglow",
       "date": "2026-12-18",
-      "time": "9:30 AM",
-      "location": "Library Center - Story Hour Room (45)",
-      "source": "Springfield-Greene County Library"
+      "time": "5:00 PM",
+      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
+      "source": "Springfield-Greene County Park Board"
     },
     {
-      "title": "Tiny Tots Storytime",
+      "title": "Festival of Lights Free Ice Skating",
       "date": "2026-12-18",
-      "time": "10:00 AM",
-      "location": "Library Station - Story Hour Room (30)",
-      "source": "Springfield-Greene County Library"
+      "time": "6:30 PM",
+      "location": "Brightspeed Ice Park - 635 E Trafficway Springfield MO 65806",
+      "source": "Springfield-Greene County Park Board"
     },
     {
-      "title": "Racing to Read Storytime",
-      "date": "2026-12-18",
+      "title": "\"The Muppet Christmas Carol\" Sing-Along",
+      "date": "2026-12-19",
       "time": "10:30 AM",
-      "location": "Library Center - Story Hour Room (45)",
+      "location": "Library Center - Annie Busch Community Room (100)",
       "source": "Springfield-Greene County Library"
     },
     {
       "title": "Racing to Read Storytime",
-      "date": "2026-12-18",
-      "time": "11:15 AM",
+      "date": "2026-12-19",
+      "time": "11:00 AM",
       "location": "Library Station - Story Hour Room (30)",
       "source": "Springfield-Greene County Library"
     }
