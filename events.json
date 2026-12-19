@@ -1,21 +1,7 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-18T16:08:58-06:00",
+  "updated": "2026-12-18T23:25:38-06:00",
   "events": [
-    {
-      "title": "8th Annual Gardens Aglow",
-      "date": "2026-12-18",
-      "time": "5:00 PM",
-      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
-      "source": "Springfield-Greene County Park Board"
-    },
-    {
-      "title": "Festival of Lights Free Ice Skating",
-      "date": "2026-12-18",
-      "time": "6:30 PM",
-      "location": "Brightspeed Ice Park - 635 E Trafficway Springfield MO 65806",
-      "source": "Springfield-Greene County Park Board"
-    },
     {
       "title": "\"The Muppet Christmas Carol\" Sing-Along",
       "date": "2026-12-19",
@@ -29,6 +15,20 @@
       "time": "11:00 AM",
       "location": "Library Station - Story Hour Room (30)",
       "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "8th Annual Gardens Aglow",
+      "date": "2026-12-19",
+      "time": "5:00 PM",
+      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
+      "source": "Springfield-Greene County Park Board"
+    },
+    {
+      "title": "8th Annual Gardens Aglow",
+      "date": "2026-12-20",
+      "time": "5:00 PM",
+      "location": "Mizumoto Japanese Stroll Garden - 2400 S Scenic Springfield MO 65807",
+      "source": "Springfield-Greene County Park Board"
     }
   ]
 }
