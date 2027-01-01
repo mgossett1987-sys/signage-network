@@ -1,14 +1,7 @@
 {
   "title": "Family Fun Around The Area",
-  "updated": "2026-12-31T13:58:17-06:00",
+  "updated": "2027-01-01T01:11:37-06:00",
   "events": [
-    {
-      "title": "Libraries Closing Early",
-      "date": "2026-12-31",
-      "time": "5:00 PM",
-      "location": "Library Center",
-      "source": "Springfield-Greene County Library"
-    },
     {
       "title": "Racing to Read Storytime",
       "date": "2027-01-02",
@@ -27,6 +20,13 @@
       "title": "Pajama Storytime",
       "date": "2027-01-04",
       "time": "6:00 PM",
+      "location": "Library Center - Story Hour Room (45)",
+      "source": "Springfield-Greene County Library"
+    },
+    {
+      "title": "Tiny Tots Storytime",
+      "date": "2027-01-05",
+      "time": "9:30 AM",
       "location": "Library Center - Story Hour Room (45)",
       "source": "Springfield-Greene County Library"
     }
